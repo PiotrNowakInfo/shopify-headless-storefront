@@ -11,6 +11,14 @@ SurgeryCode is a headless storefront concept that separates the presentation lay
 
 This project is designed as a portfolio-ready example of modern headless commerce architecture and frontend integration with a real ecommerce platform.
 
+## Visual Overview
+
+<div align="center">
+  <img src="src/assets/shopify-headless-storefront_netlify.webp" alt="Headless Storefront App Preview" width="800" style="border-radius: 8px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
+  <br />
+  <img src="src/assets/snippetshub-demo-myshopify.webp" alt="Shopify Store configuration" width="800" style="border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" />
+</div>
+
 ## Problems this project solves
 
 - Shows how to connect a custom React frontend with Shopify Storefront API.
