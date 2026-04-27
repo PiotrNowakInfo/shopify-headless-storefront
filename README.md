@@ -5,6 +5,9 @@ Portfolio project built by Piotr Nowak using React, Vite, Chakra UI and Shopify 
 GitHub profile:
 [github.com/PiotrNowakInfo/](https://github.com/PiotrNowakInfo/)
 
+Live Preview:
+[shopify-headless-storefront.netlify.app](https://shopify-headless-storefront.netlify.app/)
+
 ## Project overview
 
 SurgeryCode is a headless storefront concept that separates the presentation layer from the ecommerce engine. The frontend is responsible for speed, UX and brand experience, while Shopify handles product data, cart persistence and checkout.
